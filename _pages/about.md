@@ -94,6 +94,8 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 
 ### Co-authored publications
 
+1. Bixian Song, Lingchong Zhong, Xing Guo, **Zaixing Sun**, Xunyong Yang and Hui Liu, “Permutation Flow Shop Scheduling Optimization with Batch Heat Treatment for Gear Manufacturing,” in *2026 8th International Conference on Data-driven Optimization of Complex Systems (DOCS)*, 2026, pp. 1–6. [doi: 10.1109/DOCS70981.2026.11698620](https://doi.org/10.1109/DOCS70981.2026.11698620). [[pdf]](/publications/Song2026-DOCS.pdf).
+
 1. Yanyu Shen, Chonglin Gu, Xin Chen, Xiaoyu Gao, **Zaixing Sun**, and Hejiao Huang, “Elastic Scaling of Resources for Energy-efficient Container Cloud Using Reinforcement Learning,” *IEEE Transactions on Green Communications and Networking*, pp. 1–14, 2025, [doi: 10.1109/TGCN.2025.3552594](https://doi.org/10.1109/TGCN.2025.3552594). [[pdf]](/publications/Sun2025-TGCN-Shen.pdf)
 
 1. Xin Chen, Chonglin Gu, Xiaoyu Gao, Yanyu Shen, **Zaixing Sun**, and Hejiao Huang, “Virtual Machine Placement for Minimizing Image Retrieval Cost and Communication Cost in Cloud Data Center,” *IEEE Transactions on Network and Service Management*, vol. 21, no. 2, pp. 1998–2011, 2024, [doi:10.1109/TNSM.2024.3351148](https://doi.org/10.1109/TNSM.2024.3351148). [[pdf]](/publications/Sun2024-TNSM-Chen.pdf)

@@ -174,6 +174,19 @@ volume = {1},
 year = {2025}
 }`,
 
+    'Song2026-DOCS': `@inproceedings{Song2026,
+author = {Song, Bixian and Zhong, Lingchong and Guo, Xing and Sun, Zaixing and Yang, Xunyong and Liu, Hui},
+booktitle = {2026 8th Int. Conf. Data-driven Optim. Complex Syst.},
+doi = {10.1109/DOCS70981.2026.11698620},
+file = {:Users/zaixing/Github/Mendeley Desktop/2026 8th International Conference on Data-driven Optimization of Complex Systems (DOCS)/Song et al.. 2026. Permutation Flow Shop Scheduling Optimization with Batch Heat Treatment for Gear Manufacturing.pdf:pdf},
+isbn = {979-8-3195-0983-3},
+month = {jul},
+pages = {1--6},
+publisher = {IEEE},
+title = {{Permutation Flow Shop Scheduling Optimization with Batch Heat Treatment for Gear Manufacturing}},
+url = {https://ieeexplore.ieee.org/document/11698620/},
+year = {2026}
+}`,
 
 
 }
