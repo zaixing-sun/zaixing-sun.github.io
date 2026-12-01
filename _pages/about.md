@@ -35,6 +35,7 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 
 ## 🔥 News
 
+- *20026.11*: One first-author paper was accepted by ESWA.
 - *2026.08*: Served as the principal investigator of a China Postdoctoral Science Foundation project.
 - *2026.07*: Received the Outstanding Ph.D. Dissertation Award from the Heilongjiang Computer Federation.
 
@@ -52,6 +53,8 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 <small><i>These papers are provided for academic research and rapid dissemination purposes only. Copyright belongs to the respective publishers.</i></small>
 
 ### First-author publications
+
+1. `Zaixing Sun`, Bin Qian, Rong Hu, Qingbo Wu, Bin Wang, Fan Zhang, and Yi Mei, “A hybrid Bayesian evolutionary algorithm with block properties for energy-constrained speed-scalable reentrant job shop scheduling,” *Expert Systems with Applications*, vol. 337, p. 135226, Mar. 2027, [doi:10.1016/j.eswa.2026.135226](https://doi.org/10.1016/j.eswa.2026.135226). [[pdf]](/publications/Sun2027-ESWA.pdf) <a href="#" class="bib-link" data-paper="Sun2027-ESWA">[cite]</a> (CCF C, <span style="color:red">TOP Journal</span>)
 
 1. `Zaixing Sun`, Liang Zhang, Quan Tang, Jun Jiang, Chonglin Gu, and Bin Wang, “Multitask Cooperative Genetic Programming for Co-Scheduling Online-Offline Workflows in the Cloud,” in *Proceedings of the IEEE INFOCOM 2026 - IEEE Conference on Computer Communications*, 2026, pp. 1–6, [doi:10.1109/INFOCOM59046.2026.11571438](https://doi.org/10.1109/INFOCOM59046.2026.11571438). [[pdf]](/publications/Sun2026-INFOCOM.pdf) <a href="#" class="bib-link" data-paper="Sun2026-INFOCOM">[cite]</a> (<span style="color:red">CCF A</span>)
 

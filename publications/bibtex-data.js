@@ -189,4 +189,16 @@ year = {2026}
 }`,
 
 
+    'Sun2027-ESWA': `@article{Sun2027-ESWA,
+author = {Sun, Zaixing and Qian, Bin and Hu, Rong and Wu, Qingbo and Wang, Bin and Zhang, Fan and Mei, Yi},
+doi = {10.1016/j.eswa.2026.135226},
+journal = {Expert Systems with Applications},
+title = {{A hybrid Bayesian evolutionary algorithm with block properties for energy-constrained speed-scalable reentrant job shop scheduling}},
+url = {https://doi.org/10.1016/j.eswa.2026.135226 https://linkinghub.elsevier.com/retrieve/pii/S095741742604128X},
+volume = {337},
+year = {2027}
+}`,
+
+
+
 }
