@@ -26,7 +26,7 @@ Centre for Data Science and Artificial Intelligence & School of Engineering and 
 
 His research focuses on workflow scheduling, resource allocation, and intelligent optimization for cloud/edge/fog computing, computing power networks, and smart manufacturing systems.
 Methodologically, he is interested in evolutionary machine learning, genetic programming hyper-heuristics, cooperative coevolution, multitask optimization, Bayesian search, deep reinforcement learning, and metaheuristic optimization.
-He has published 13 first- or corresponding-author papers, including 12 as first author and 1 as corresponding author. These publications include 5 papers in CCF-A venues or CAS Q1 journals (5 Top journals) and 1 paper in a leading Chinese journal.
+He has published 13 first- or corresponding-author papers, including 12 as first author and 1 as corresponding author. His publications include 4 CCF-A papers, 5 papers in CAS Q1 TOP journals, 1 CCF-B journal paper as corresponding author, and 1 paper in a leading Chinese journal.
 <!-- He also has 7 first-author/corresponding-author manuscripts submitted to or under review at CCF-A venues or CAS Q1 journals, including IEEE TSC, IEEE TMC, IEEE TPDS, IEEE TEVC, IEEE INFOCOM, and SODA. -->
 He is the principal investigator of a China Postdoctoral Science Foundation project and a core member of a major research project at Pengcheng Laboratory. 
 He received the Outstanding Ph.D. Dissertation Award from the Heilongjiang Computer Federation.
@@ -67,7 +67,7 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 
 1. `Zaixing Sun`, Hejiao Huang, Zhikai Li, Chonglin Gu, Ruitao Xie, and Bin Qian, “Efficient, economical and energy-saving multi-workflow scheduling in hybrid cloud,” *Expert Systems with Applications*, vol. 228, p. 120401, Oct. 2023, [doi:10.1016/j.eswa.2023.120401](https://doi.org/10.1016/j.eswa.2023.120401). [[pdf]](/publications/Sun2023-ESWA.pdf) <a href="#" class="bib-link" data-paper="Sun2023-ESWA">[cite]</a> (CCF C, <span style="color:red">TOP Journal</span>)
 
-1. `Zaixing Sun`, Hejiao Huang, Zhikai Li, and Chonglin Gu, “Energy-efficient real-time multi-workflow scheduling in container-based cloud,” *Journal of Combinatorial Optimization*, vol. 49, no. 34, pp. 1–21, 2025, [doi:10.1007/s10878-025-01265-8](https://doi.org/10.1007/s10878-025-01265-8). [[pdf]](/publications/Sun2025-JOCO.pdf) <a href="#" class="bib-link" data-paper="Sun2025-JOCO">[cite]</a>
+1. `Zaixing Sun`, Hejiao Huang, Zhikai Li, and Chonglin Gu, “Energy-efficient real-time multi-workflow scheduling in container-based cloud,” *Journal of Combinatorial Optimization*, vol. 49, no. 2, article 34, pp. 1–21, Mar. 2025, [doi:10.1007/s10878-025-01265-8](https://doi.org/10.1007/s10878-025-01265-8). [[pdf]](/publications/Sun2025-JOCO.pdf) <a href="#" class="bib-link" data-paper="Sun2025-JOCO">[cite]</a>
 
 1. `Zaixing Sun`, Fangfang Zhang, Yi Mei, Hejiao Huang, Chonglin Gu, Bin Qian, and Mengjie Zhang, “Evolving Scheduling Heuristics for Energy-Efficient Dynamic Workflow Scheduling in Cloud via Genetic Programming Hyper-Heuristics,” in *Proceedings of the International Conference on Intelligent Computing*, 2024, pp. 169–182, [doi:10.1007/978-981-97-5578-3_14](https://doi.org/10.1007/978-981-97-5578-3_14). [[pdf]](/publications/Sun2024-ICIC.pdf) <a href="#" class="bib-link" data-paper="Sun2024-ICIC">[cite]</a> (CCF C)
 
@@ -132,7 +132,7 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 </tbody>
 </table>
 
-## 📖 Educations
+## 📖 Education
 
 <table>
 <tbody>
