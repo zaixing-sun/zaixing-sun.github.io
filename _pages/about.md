@@ -82,7 +82,7 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 
 ### Corresponding-author publications
 
-1. Liang Zhang, **Zaixing Sun**<sup>&#42;</sup>, Jun Jiang, Quan Tang, and Xuhao Tang, “Cooperative coevolutionary genetic programming for energy-efficient dynamic workflow scheduling in heterogeneous container clouds,” *Automated Software Engineering*, vol. 34, no. 1, article 20, Mar. 2027, [doi:10.1007/s10515-026-00724-8](https://doi.org/10.1007/s10515-026-00724-8). [[pdf]](/publications/Sun2027-ASE.pdf) <a href="#" class="bib-link" data-paper="Sun2027-ASE">[cite]</a> (CCF B)
+1. Liang Zhang, `Zaixing Sun`<sup>&#42;</sup>, Jun Jiang, Quan Tang, and Xuhao Tang, “Cooperative coevolutionary genetic programming for energy-efficient dynamic workflow scheduling in heterogeneous container clouds,” *Automated Software Engineering*, vol. 34, no. 1, article 20, Mar. 2027, [doi:10.1007/s10515-026-00724-8](https://doi.org/10.1007/s10515-026-00724-8). [[pdf]](/publications/Sun2027-ASE.pdf) <a href="#" class="bib-link" data-paper="Sun2027-ASE">[cite]</a> (CCF B)
 
 <!-- ### Selected manuscripts under review
 
