@@ -174,6 +174,22 @@ volume = {1},
 year = {2025}
 }`,
 
+    'Sun2027-ASE': `@article{Sun2027-ASE,
+abstract = {Automated code review and software quality evaluation are increasingly performed through CI/CD pipelines composed of interdependent analysis and testing tasks. Code changes arrive continuously, and multiple pipelines may compete for shared cloud resources. Scheduling these workflows is challenging because tasks have precedence and deadline constraints, while heterogeneous instances differ in resource capacity and power consumption. Container co-location improves resource utilization but requires the scheduler to jointly determine task priority, hosting instance, and container CPU allocation. These decisions affect execution time, deadline satisfaction, and energy consumption. This paper formulates an energy-efficient dynamic multi-workflow scheduling problem with heterogeneous instances, container co-location, and vertical CPU scaling. A cooperative coevolutionary genetic programming (CCGP) method is developed to evolve three scheduling rules for task selection, instance selection, and container CPU allocation. Each candidate is evaluated with collaborators drawn from the historical best heuristic, the previous generation's best heuristic, and a randomly selected heuristic from the Elite Archive. Energy-aware features, including instance workload, dynamic power, power per unit of CPU capacity, and predicted incremental energy, are introduced to guide evolution. Experiments based on real-world traces cover different numbers of workflows and arrival intensities. CCGP achieves the lowest total energy consumption in all 21 test scenarios, reducing energy consumption by approximately 30.58%, 20.61%, and 34.55% compared with Random, Binpacking, and Spread, respectively, and by 1.48%, 7.05%, and 3.03% compared with E-DWS, E-RMWS, and ULS, respectively. It also maintains high CPU utilization and competitive deadline satisfaction, demonstrating the effectiveness of jointly evolving task, instance, and container CPU allocation rules for energy-efficient dynamic workflow scheduling.},
+author = {Zhang, Liang and Sun, Zaixing and Jiang, Jun and Tang, Quan and Tang, Xuhao},
+doi = {10.1007/s10515-026-00724-8},
+issn = {0928-8910},
+journal = {Automated Software Engineering},
+keywords = {container cloud,container CPU,cooperative coevolution,dynamic workflow scheduling,energy efficiency,genetic programming,scaling},
+month = {mar},
+number = {1},
+pages = {20},
+title = {{Cooperative coevolutionary genetic programming for energy-efficient dynamic workflow scheduling in heterogeneous container clouds}},
+url = {https://link.springer.com/article/10.1007/s10515-026-00724-8},
+volume = {34},
+year = {2027}
+}`,
+
     'Song2026-DOCS': `@inproceedings{Song2026,
 author = {Song, Bixian and Zhong, Lingchong and Guo, Xing and Sun, Zaixing and Yang, Xunyong and Liu, Hui},
 booktitle = {2026 8th Int. Conf. Data-driven Optim. Complex Syst.},

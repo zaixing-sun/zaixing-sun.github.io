@@ -26,7 +26,7 @@ Centre for Data Science and Artificial Intelligence & School of Engineering and 
 
 His research focuses on workflow scheduling, resource allocation, and intelligent optimization for cloud/edge/fog computing, computing power networks, and smart manufacturing systems.
 Methodologically, he is interested in evolutionary machine learning, genetic programming hyper-heuristics, cooperative coevolution, multitask optimization, Bayesian search, deep reinforcement learning, and metaheuristic optimization.
-He has published 12 first-author papers, including 5 papers in CCF-A venues or CAS Q1 journals (5 Top journals) and 1 paper in a leading Chinese journal.
+He has published 13 first- or corresponding-author papers, including 12 as first author and 1 as corresponding author. These publications include 5 papers in CCF-A venues or CAS Q1 journals (5 Top journals) and 1 paper in a leading Chinese journal.
 <!-- He also has 7 first-author/corresponding-author manuscripts submitted to or under review at CCF-A venues or CAS Q1 journals, including IEEE TSC, IEEE TMC, IEEE TPDS, IEEE TEVC, IEEE INFOCOM, and SODA. -->
 He is the principal investigator of a China Postdoctoral Science Foundation project and a core member of a major research project at Pengcheng Laboratory. 
 He received the Outstanding Ph.D. Dissertation Award from the Heilongjiang Computer Federation.
@@ -35,7 +35,8 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 
 ## 🔥 News
 
-- *20026.11*: One first-author paper was accepted by ESWA.
+- *2026.12*: One corresponding-author paper was accepted by [*ASE*](https://doi.org/10.1007/s10515-026-00724-8).
+- *2026.11*: One first-author paper was accepted by ESWA.
 - *2026.08*: Served as the principal investigator of a China Postdoctoral Science Foundation project.
 - *2026.07*: Received the Outstanding Ph.D. Dissertation Award from the Heilongjiang Computer Federation.
 
@@ -79,6 +80,10 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 
 1. `Zaixing Sun`, Rong Hu, Bin Qian, Bo Liu, and Guo Lin Che, “Salp Swarm Algorithm Based on Blocks on Critical Path for Reentrant Job Shop Scheduling Problems,” in *Proceedings of the International Conference on Intelligent Computing*, 2018, pp. 638–648, [doi:10.1007/978-3-319-95930-6_64](https://doi.org/10.1007/978-3-319-95930-6_64). [[pdf]](/publications/Sun2018-ICIC.pdf)
 
+### Corresponding-author publications
+
+1. Liang Zhang, **Zaixing Sun**<sup>*</sup>, Jun Jiang, Quan Tang, and Xuhao Tang, “Cooperative coevolutionary genetic programming for energy-efficient dynamic workflow scheduling in heterogeneous container clouds,” *Automated Software Engineering*, vol. 34, no. 1, article 20, Mar. 2027, [doi:10.1007/s10515-026-00724-8](https://doi.org/10.1007/s10515-026-00724-8). [[pdf]](/publications/Sun2027-ASE.pdf) <a href="#" class="bib-link" data-paper="Sun2027-ASE">[cite]</a> (*Corresponding author*)
+
 <!-- ### Selected manuscripts under review
 
 1. `Zaixing Sun`, Qingbo Wu, Bin Wang, Fan Zhang, Yi Mei, and Keqin Li. “A Multitask Cooperative Genetic Programming Hyper-Heuristic for Co-scheduling Coupled Online and Offline Cloud Workflows.” *IEEE Transactions on Services Computing*. Under review. (<span style="color:red">CCF A, CAS Q1 TOP Journal</span>)
@@ -95,7 +100,7 @@ He welcomes inquiries and collaboration via email at [zaixing.sun@micc.hitsz.edu
 
 1. Gang Yan, Hejiao Huang, Chonglin Gu, `Zaixing Sun`*, Yi Mei, and Keqin Li. “QoS-Aware Dynamic Joint Service Placement and Workflow Scheduling in Cloud-Assisted Edge Computing.” *IEEE Transactions on Parallel and Distributed Systems*. Under review. (*Co-corresponding author;* <span style="color:red">CCF A, CAS Q1 TOP Journal</span>) -->
 
-### Co-authored publications
+### Other co-authored publications
 
 1. Bixian Song, Lingchong Zhong, Xing Guo, **Zaixing Sun**, Xunyong Yang and Hui Liu, “Permutation Flow Shop Scheduling Optimization with Batch Heat Treatment for Gear Manufacturing,” in *2026 8th International Conference on Data-driven Optimization of Complex Systems (DOCS)*, 2026, pp. 1–6. [doi: 10.1109/DOCS70981.2026.11698620](https://doi.org/10.1109/DOCS70981.2026.11698620). [[pdf]](/publications/Song2026-DOCS.pdf).
 
